@@ -1,0 +1,7 @@
+sounddevice
+numpy
+scipy
+pyttsx3
+pyaudio
+webrtcvad
+soundfile
