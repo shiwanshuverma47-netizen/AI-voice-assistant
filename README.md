@@ -1,19 +1,30 @@
-# AI Voice Assistant (MVP)
+# 🎙️ AI Voice Assistant (MVP)
 
-This repository contains an AI voice assistant MVP.
+An AI-powered voice assistant built for personal use and learning purposes.  
+This project focuses on offline speech processing, intent handling, and voice responses.
 
-## Goals
-- Hotword detection, speech-to-text (local), intent handling, and speech responses.
-- Cross-platform but starting with Windows desktop.
+---
 
-## How to run locally
-1. Create a Python virtual environment: python -m venv .venv
-2. Activate it: .\.venv\Scripts\activate
-3. Install requirements: pip install -r requirements.txt
-4. Run audio test: python audio_test.py
+## 🚀 Features
 
-## Development
-- We will use open-source STT (Whisper or Vosk), `sounddevice` for I/O, and `pyttsx3` or Coqui for TTS.
+- 🎧 Hotword detection  
+- 🗣️ Speech-to-Text (Offline)  
+- 🧠 Intent recognition (basic commands)  
+- 🔊 Text-to-Speech responses  
+- 💻 Runs locally (no internet required for core features)
 
-## License
-MIT
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Python  
+- **Speech-to-Text:** Whisper / Vosk  
+- **Audio I/O:** sounddevice  
+- **Text-to-Speech:** pyttsx3 / Coqui TTS  
+
+---
+
+## 📂 Project Structure
+
+
+
